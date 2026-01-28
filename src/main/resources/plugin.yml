@@ -1,0 +1,17 @@
+name: LunRPTweaks
+version: '1.0'
+main: org.nikitosruban007.lunRPTweaks.LunRPTweaks
+api-version: '1.21'
+authors: [ nikitosruban007_ ]
+description: Plugin with RP Tweaks for Minecraft server "LunLand"
+commands:
+  me:
+  do:
+  roll:
+  try:
+  lrpt:
+
+permissions:
+  lrpt.reload:
+    default: op
+

@@ -1,0 +1,39 @@
+#Стук с шифтом/без шифта
+require-shift: true
+
+#Настройка кулдауна
+cooldown:
+  enabled: true
+  millis: 800
+
+#Звуки для стука
+sounds:
+  wood: ENTITY_ZOMBIE_ATTACK_WOODEN_DOOR
+  iron: ENTITY_ZOMBIE_ATTACK_IRON_DOOR
+  glass: BLOCK_GLASS_BREAK
+
+#Настройка громкости та питча
+sound-settings:
+  volume: 1.0
+  pitch: 1.0
+
+rp:
+  # Радиус, в котором игроки видят RP-сообщения (/me, /do, /roll, /try)
+  radius: 50
+  #Максимальная длина текста RP-сообщения
+  max-length: 200
+
+roll:
+  # Максимальное значение по умолчанию
+  default-max: 100
+  # Абсолютный лимит
+  max-limit: 1000
+
+#Формат сообщений (Поддержка MiniMessages)
+formats:
+  me: "<gray>* <white>%player%</white> <italic>%text%</italic></gray>"
+  do: "<aqua>[do]</aqua> <white>%text%</white>"
+  roll: "<gray>[ROLL]</gray> <white>%player%</white> → <yellow>%result%</yellow>/<gray>%max%</gray>"
+  try-success: "<green>[TRY]</green> <white>%player%</white> <italic>%text%</italic> - <green>получилось</green>"
+  try-fail: "<red>[TRY]</red> <white>%player%</white> <italic>%text%</italic> - <red>не получилось</red>"
+  reload-config: "<green>[LunRPTweaks]</green> <white>Config reloaded.</white>"
